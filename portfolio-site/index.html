@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Joseph Mmusi Mototo | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/profile.jpg" alt="Your profile photo" class="brand-img" />
+        <div class="brand-text">
+          <strong>Joseph Mmusi Mototo</strong>
+          <span>Web Developer • Programmer • Designer • Data Analyst • Software Engineer </span>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <!-- <button id="themeToggle" class="btn btn-ghost" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button> -->
+        <button class="theme-toggle" id="themeToggle">
+          🌙
+        </button>
+        <a class="nav-link" data-nav="index" href="index.html">Home</a>
+        <a class="nav-link" data-nav="certificate" href="certificate.html">Certificates</a>
+        <a class="nav-link" data-nav="about" href="about.html">About</a>
+        <a class="nav-link" data-nav="projects" href="projects.html">Projects</a>
+        <a class="nav-link" data-nav="gallery" href="gallery.html">Gallery</a>
+        <a class="nav-link" data-nav="contact" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+<section class="hero card">
+  <div>
+    <h4 class="title">Hi, I'm <span class="accent">Joseph Mmusi Mototo</span></h4>
+    <p class="subtitle">I build clean, responsive websites and interactive user experiences.</p>
+    <div class="hero-cta">
+      <a href="projects.html" class="btn">See my work</a>
+      <button id="greetBtn" class="btn btn-ghost">Greet me</button>
+    </div>
+    <p id="greeting" class="muted"></p>
+    <div class="meta">
+      <span><i class="fas fa-map-marker-alt"></i> East London, South Africa</span>
+      <span><i class="fas fa-envelope"></i> <a href="emjaay0527@gmail.com">emjaay0527@gmail.com</a></span>
+    </div>
+  </div>
+  <img src="assets/profile.jpg" alt="Your portrait" class="hero-img"/>
+</section>
+
+<section class="grid two">
+  <article class="card">
+    <h2>About Me</h2>
+    <p>I'm a passionate developer with skills in HTML, CSS, JavaScript and more. I love solving problems and crafting delightful interfaces.</p>
+    <a class="btn-link" href="about.html">Learn more →</a>
+  </article>
+  <article class="card">
+    <h2>Latest Project</h2>
+    <p>A quick highlight of something cool you're working on. Replace this with real content.</p>
+    <a class="btn-link" href="projects.html">View projects →</a>
+  </article>
+</section>
+
+<section class="card">
+  <h2>Social Feed</h2>
+  <p class="muted">A mini social-style section for assignment interactivity: post an update and like it.</p>
+  <form id="postForm" class="post-form" aria-label="Create a post">
+    <input id="postInput" type="text" placeholder="What's on your mind?" aria-label="Post text" />
+    <button type="submit" class="btn"><i class="fas fa-paper-plane"></i> Post</button>
+  </form>
+  <ul id="feed" class="feed"></ul>
+</section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Joseph Mmusi Mototo. All rights reserved.</p>
+       <div class="socials">
+        <a href="mailto:emjaay0527@gmail.com" aria-label="emjaay0527@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="https://linkedin.com/in/mmusi-emjaay-974478253" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/Emjaay2705" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  <script src="script.js"></script>
+</body>
+</html>
